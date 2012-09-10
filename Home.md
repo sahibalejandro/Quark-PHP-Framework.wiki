@@ -1,1 +1,0 @@
-Welcome to the Quark-PHP-Framework wiki!
