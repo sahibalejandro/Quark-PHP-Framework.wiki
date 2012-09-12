@@ -35,4 +35,5 @@ Cookie's lifetime in seconds, defaults to 15 days.
     $config['cookie_domain'] = null;
     
 The *domain name* where your cookies will be available, this is usefull when you create a multilingual website and the *subdomain* is the language prefix and you want share your cookie data across subdomains.  
+
 *To lear how to build multilingual websites with QuarkPHP read the [Multilingual-websites](Multilingual-websites/) section.
