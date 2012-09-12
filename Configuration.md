@@ -45,3 +45,7 @@ When debug is true, all error messages will be displayed, you should set this to
 
 The language prefixes used in multilingual websites.  
 *To lear how to build multilingual websites with QuarkPHP read the [Multilingual-websites](Multilingual-websites/) section.
+
+    $config['lang_on_subdomain'] = false;
+
+Defines if the language prefix will be on the subdomain of any URL, or will be as a part of the URL path, for example, if is set to false then the URLs will be like "*mydomain.com/eng/home/*", if is set to true then the URLs will be like "*eng.mydomian.com/home/*"
