@@ -48,4 +48,4 @@ The language prefixes used in multilingual websites.
 
     $config['lang_on_subdomain'] = false;
 
-Defines if the language prefix will be on the subdomain of any URL, or will be as a part of the URL path, for example, if is set to false then the URLs will be like "*mydomain.com/eng/home/*", if is set to true then the URLs will be like "*eng.mydomian.com/home/*"
+Defines if the language prefix will be **on the subdomain of URLs**, or will be as **a part of the URL path**, for example, if is set to *false* then the URLs will be like "*mydomain.com/eng/home/*", if is set to *true* then the URLs will be like "*eng.mydomian.com/home/*"
