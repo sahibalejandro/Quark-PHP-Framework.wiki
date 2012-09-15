@@ -67,3 +67,43 @@ List of *paths* where you put your scripts for class definitions, this is used a
 
 Database
 --------
+
+QuarkPHP supports multiple databases connections.  
+By default there is a default connection named *default* (*$db_config['default']*) as you see.  
+If you need to connect to more than one database in your project you'll need to define more *$db_config['connection_name']* variables with your database connection settings, where *connection_name* is the name you want for that specific connection.
+
+    $db_config['default']['host'] = 'localhost';
+
+Database host, *in this case for **default** connection*.
+
+    $db_config['default']['database'] = 'database';
+
+Database name
+
+    $db_config['default']['user'] = 'user';
+
+Database user
+
+    $db_config['default']['password'] = 'password';
+
+Database password
+
+    $db_config['default']['options'] = array();
+
+Driver specific options for the PDO object used by the ORM engine.  
+For more information read [http://www.php.net/manual/es/pdo.setattribute.php](http://www.php.net/manual/es/pdo.setattribute.php)
+
+    $db_config['default']['charset'] = 'UTF8';
+
+Character encoding to use in the "SET NAMES" query, *you don't need to execute this query, QuarkPHP do it for you.*
+
+Routes
+------
+
+    $routes = array();
+    
+Asociative array where the key is the regexp to match and the value is the the
+route to be used.
+
+Example: *"home/([0-9]+)" => 'home/entry/$1'*
+Any URL that match *"home/<number>"* will be trated as *"home/entry/<number>"*
