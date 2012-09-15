@@ -12,4 +12,4 @@ Documentation Index
 
  1. [Installation](Installation)
  2. [Configuration](Configuration)
- 3. [URL Requests](URL Requests)
+ 3. [URL Requests](URL-Requests)
