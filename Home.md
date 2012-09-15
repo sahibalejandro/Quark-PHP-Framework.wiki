@@ -1,5 +1,3 @@
-***This page is not organized yet, please refer to [Pages](wiki/_pages/) for start reading the documentation.***
-
 QuarkPHP is a framework written by [Sahib J. Leo](http://sahibalejandro.com).
 
 Before all, let me tell you that my english is not good, but I'll do my best.
@@ -10,6 +8,8 @@ I'll try to maintain the documentation up to date and easy to read.
 
 Documentation Index
 -------------------
+***The index is not organized yet, please refer to [Pages](wiki/_pages/) for start reading the documentation.***
+
  1. [Installation](Installation)
  2. [Configuration](Configuration)
  3. [URL Requests](URL Requests)
