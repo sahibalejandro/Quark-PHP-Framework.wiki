@@ -13,7 +13,7 @@ The time zone configuration to use in your project, this is needed if you use PH
 
     $config['lc_all'] = null;
 
-Value used automatically with PHP's function [set_locale()](http://www.php.net/manual/en/function.setlocale.php), if this value is not *null* then all the following *lc_xyz* configuration variables will be ignored.
+Value used automatically with PHP's function [set_locale()](http://www.php.net/manual/en/function.setlocale.php), if this value is not `null` then all the following `lc_xyz` configuration variables will be ignored.
 
     $config['lc_collate']  = '0';
     $config['lc_ctype']    = '0';
@@ -22,12 +22,12 @@ Value used automatically with PHP's function [set_locale()](http://www.php.net/m
     $config['lc_numeric']  = '0';
     $config['lc_time']     = array('es_MX.UTF8', 'esm');
 
-All *lc_xyz* variables have the same behavior of **LC_XYZ** PHP's constants, and are used with [set_locale()](http://www.php.net/manual/en/function.setlocale.php) automatically only if *lc_all* is not *null*.  
+All `lc_xyz` variables have the same behavior of `LC_XYZ` PHP's constants, and are used with [set_locale()](http://www.php.net/manual/en/function.setlocale.php) automatically only if `$config['lc_all']` is not `null`.  
 **If you dont know what this is then probably you'll don't need them.**
 
     $config['error_magic_quotes_gpc'] = true;
 
-If this value is *true* then the script's execution will stops **if magic quotes GPC is activated**, showing an error message.  
+If this value is `true` then the script's execution will stops **if magic quotes GPC is activated**, showing an error message.  
 *You should never use magic quotes GPC.*
 
     $config['cookie_life_time'] = 1296000;
@@ -51,7 +51,7 @@ The language prefixes used in multilingual websites.
 
     $config['lang_on_subdomain'] = false;
 
-Defines if the language prefix will be **on the subdomain of URLs**, or will be as **a part of the URL path**, for example, if is set to *false* then the URLs will be like "*mydomain.com/eng/home/*", if is set to *true* then the URLs will be like "*eng.mydomian.com/home/*"
+Defines if the language prefix will be **on the subdomain of URLs**, or will be as **a part of the URL path**, to know more about this please read [URL Requests](URL-Requests/) documentation.
 
     $config['error_reporting'] = E_ALL ^ E_DEPRECATED;
 
@@ -59,7 +59,7 @@ Flags for error reporting, this value is used automatically with PHP's [error_re
 
     $config['auto_includes'] = array();
 
-List of PHP scripts that are included before the controller is instantiated, these scripts should be in the "_application/includes/_" path.
+List of PHP scripts that are included before the controller is instantiated, these scripts should be in the `application/includes/` path.
 
     $config['class_paths'] = array();
 
@@ -69,12 +69,12 @@ Database
 --------
 
 QuarkPHP supports multiple databases connections.  
-By default there is a default connection named *default* (*$db_config['default']*) as you see.  
-If you need to connect to more than one database in your project you'll need to define more *$db_config['connection_name']* variables with your database connection settings, where *connection_name* is the name you want for that specific connection.
+By default there is a default connection named *default* (`$db_config['default']`) as you see.  
+If you need to connect to more than one database in your project you'll need to define more `$db_config['connection_name']` variables with your database connection settings, where *connection_name* is the name you want for that specific connection.
 
     $db_config['default']['host'] = 'localhost';
 
-Database host, *in this case for **default** connection*.
+Database host, _in this case for *default* connection._
 
     $db_config['default']['database'] = 'database';
 
@@ -95,7 +95,7 @@ For more information read [http://www.php.net/manual/es/pdo.setattribute.php](ht
 
     $db_config['default']['charset'] = 'UTF8';
 
-Character encoding to use in the "SET NAMES" query, *you don't need to execute this query, QuarkPHP do it for you.*
+Character encoding to use in the `SET NAMES` query, *you don't need to execute this query, QuarkPHP do it for you.*
 
 Routes
 ------
@@ -105,5 +105,5 @@ Routes
 Asociative array where the key is the regexp to match and the value is the the
 route to be used.
 
-Example: *"home/([0-9]+)" => 'home/entry/$1'*
-Any URL that match *"home/<number>"* will be trated as *"home/entry/<number>"*
+Example: `"home/([0-9]+)" => 'home/entry/$1'`
+Any URL that match `home/<number>` will be trated as `home/entry/<number>`
