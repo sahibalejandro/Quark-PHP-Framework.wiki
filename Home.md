@@ -10,6 +10,6 @@ Documentation Index
 -------------------
 ***The index is not organized yet, please refer to [Pages](wiki/_pages/) for start reading the documentation.***
 
- 1. [Installation](Installation)
- 2. [Configuration](Configuration)
- 3. [URL Requests](URL-Requests)
+ 1. [Installation](wiki/Installation/)
+ 2. [Configuration](wiki/Configuration/)
+ 3. [URL Requests](wiki/URL-Requests/)
