@@ -8,7 +8,7 @@ A basic URL is formed by the following parts:
 
 Where:
  * `controller` The name of the controller class to instantiate (or `home` if not defined in the URL), all in lowercase and words separated by hypens.
- * `method` The method name of `controller` to call (or `index` if not defined in the URL), all in lowercase and words separated by hypens.
+ * `method` The `controller`'s method name to call (or `index` if not defined in the URL), all in lowercase and words separated by hypens.
  * `argument1, 2, N` Optional values passed as arguments to the controller's method called, the number of arguments is up to you.
 
 If your project is a multilingual website and `$config['lang_on_subdomain']` is `false` then the URL follows this pattern:
