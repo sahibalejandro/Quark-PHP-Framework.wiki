@@ -14,3 +14,4 @@ Documentation Index
  2. [Directory Structure](wiki/Directory-structure/)
  3. [Configuration](wiki/Configuration/)
  4. [URL Requests](wiki/URL-Requests/)
+ 5. [Controllers](wiki/Controllers/)
