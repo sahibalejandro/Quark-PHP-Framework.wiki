@@ -11,5 +11,6 @@ Documentation Index
 ***The index is not organized yet, please refer to [Pages](wiki/_pages/) for start reading the documentation.***
 
  1. [Installation](wiki/Installation/)
- 2. [Configuration](wiki/Configuration/)
- 3. [URL Requests](wiki/URL-Requests/)
+ 2. [Directory Structure](wiki/Directory-structure/)
+ 3. [Configuration](wiki/Configuration/)
+ 4. [URL Requests](wiki/URL-Requests/)
