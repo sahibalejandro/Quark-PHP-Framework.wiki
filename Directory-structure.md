@@ -38,12 +38,12 @@ Here is where you store your public files, like PDFs, ZIPs, uploads, etc. I mean
     application/public/css/
 
 Folowing the `application/public/` description, you will put here all your CSS files in order to load correctly when you use `QuarkController::includeCssFiles()` method.  
-To know more about include CSS files in your views please read [Using CSS & JavaScript resources](Using CSS & JavaScript resources/)
+To know more about include CSS files in your views please read [Using CSS & JavaScript resources](Using-CSS-&-JavaScript-resources/)
 
     application/public/js/
 
 Folowing the `application/public/` description, you will put here all your JavaScript files in order to load correctly when you use `QuarkController::includeJsFiles()` method.  
-To know more about include JavaScript files in your views please read [Using CSS & JavaScript resources](Using CSS & JavaScript resources/).
+To know more about include JavaScript files in your views please read [Using CSS & JavaScript resources](Using-CSS-&-JavaScript-resources/).
 
     application/views/
 
