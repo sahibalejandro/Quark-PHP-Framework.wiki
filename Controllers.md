@@ -6,7 +6,19 @@ class UsersController extends QuarkController
 {
     public function create()
     {
-        echo 'Hello World';
+        // Show form to create a user...
+    }
+}
+```
+
+Parameters in the URL are passed automatically to your controller's methods, for example, the URL for a user to edit their profile can be `example.com/users/edit/123`, then in your method:
+
+```php
+class UsersController extends QuarkController
+{
+    public function edit($userId)
+    {
+        // $userId is 123
     }
 }
 ```
